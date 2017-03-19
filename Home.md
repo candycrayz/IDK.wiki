@@ -1,8 +1,4 @@
-Hello, idiots!!
-echo "# ❤" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
+❤ Hello, idiots!!❤
 git remote add origin https://github.com/candycrayz/IDK.git
 git push -u origin master
 
